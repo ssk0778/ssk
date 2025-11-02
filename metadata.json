@@ -1,0 +1,5 @@
+{
+  "name": "NEXORA Mission Control",
+  "description": "A web application to visualize and simulate autonomous space-drone operations for debris tracking and interception. It features a 3D globe for tracking orbital objects, a mission planner, and a simulation console.",
+  "requestFramePermissions": []
+}
